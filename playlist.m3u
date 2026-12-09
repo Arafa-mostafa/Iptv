@@ -696,7 +696,7 @@ https://fl1002.bozztv.com/gf-zarintv/index.m3u8
 #EXTINF:-1 group-title="🇪🇬 Egyptian" tvg-id="HudaTV.eg@SD" tvg-logo="https://i.imgur.com/1UUjU26.png",Huda TV (720p) [Not 24/7]
 https://cdn.bestream.io:19360/elfaro1/elfaro1.m3u8
 #EXTINF:-1 group-title="🎤 Pop" tvg-id="BRIDGEHits.ru@SD" tvg-logo="https://i.imgur.com/sIW9oR4.png",BRIDGE Hits (576p)
-http://5.188.159.128:8070/Bridge_TV_Hits/index.m3u8
+http://31.148.48.15/Bridge_TV_Dance/index.m3u8
 #EXTINF:-1 group-title="🎤 Pop" tvg-id="DanceHits80.ru@SD" tvg-logo="https://i.imgur.com/uMw3kks.png",DanceHits80
 http://dancehits80.denvs.ru:8080/index.m3u8
 #EXTINF:-1 group-title="🎤 Pop" tvg-id="HindiHits.in@SD" tvg-logo="https://i.ibb.co/SwWjbPSv/hindi-hits-hd.png",Hindi Hits SD (1080p)
@@ -747,6 +747,8 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/myzen_tv/live.livx/playlist.m3u
 https://hls.botflix.tv/pleasant-programming/index.m3u8
 #EXTINF:-1 group-title="🕌 Islamic" tvg-id="IqraBangla.uk@SD" tvg-logo="https://i.imgur.com/BZBZAeC.png",Iqra Bangla (576p)
 https://tvsen3.aynaott.com/EuEy5mBW/index.m3u8
+#EXTINF:-1 group-title="🕌 Islamic" tvg-id="AhlouSunnahTV.sn@SD" tvg-logo="https://sunnahmediagroupe.com/logo.webp",Ahlou Sunnah TV
+https://tv.sunnahmediagroupe.com/index.m3u8
 #EXTINF:-1 group-title="🕌 Islamic" tvg-id="IqraTV.uk@SD" tvg-logo="https://iqra.tv/wp-content/uploads/2019/12/IQ-logo-light-120px.png",Iqra TV
 https://cdn149.anystream.uk:8082/app/iq53la/playlist.m3u8
 #EXTINF:-1 group-title="🕌 Islamic" tvg-id="IslamChannel.uk@SD" tvg-logo="https://i.imgur.com/bJdFH7x.png",Islam Channel (576p) [Not 24/7]
